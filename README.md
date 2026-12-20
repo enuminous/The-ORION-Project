@@ -41,3 +41,7 @@ human-led: the human Catalyst holds final accountability. See the project
 history in the folders for context.
 
 *Archive snapshot: 2026-10-30. Source: Google Drive folder "ORION ROOT REPO".*
+
+
+## Dated architecture addendum — 20 December 2026
+[Row 298 directional breath convention](ADDENDA/ROW-298-DIRECTIONAL-BREATH-CONVENTION.md) is a later addendum to this preserved archive snapshot, not a claim about the original 30 October archive contents.
